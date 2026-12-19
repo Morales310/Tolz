@@ -27,7 +27,7 @@
     <meta name="twitter:image" content="https://cdn.phototourl.com/free/2026-08-28-fae2fc23-e832-46b7-a282-1e72df8442a4.jpg">
     <link rel="icon" href="tolz.jpeg" type="image/jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9734201637944757" crossorigin="anonymous"></script>
 
     <style>
@@ -53,14 +53,14 @@
         html { scroll-behavior: smooth; }
 
         body {
-            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            font-family: 'Jost', 'Segoe UI', sans-serif;
             background: linear-gradient(180deg, var(--pink-light) 0%, #fff8fa 100%);
             color: var(--ink);
             line-height: 1.6;
             overflow-x: hidden;
         }
 
-        h1, h2, .logo { font-family: 'Playfair Display', serif; }
+        h1, h2, .logo { font-family: 'Cormorant Garamond', serif; }
         a { text-decoration: none; color: inherit; }
         img { display: block; max-width: 100%; }
         ::selection { background: var(--pink-main); color: #fff; }
@@ -132,7 +132,7 @@
             color: var(--pink-deep);
             padding: 8px 16px;
             cursor: pointer;
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Jost', sans-serif;
             font-weight: 700;
             transition: background .25s ease, color .25s ease;
         }
@@ -338,7 +338,7 @@
             border: 2px solid var(--pink-border);
             border-radius: 30px;
             font-size: 14px;
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Jost', sans-serif;
             color: var(--ink);
             background: #fff;
             box-shadow: var(--shadow-soft);
@@ -370,7 +370,7 @@
             background: #fff;
             border: 2px solid var(--pink-border);
             color: var(--pink-dark);
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Jost', sans-serif;
             font-weight: 600;
             font-size: 13px;
             padding: 9px 22px;
@@ -672,7 +672,7 @@
             cursor: pointer;
             text-decoration: underline;
             margin-bottom: 10px;
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Jost', sans-serif;
         }
 
         .cart-summary-line {
@@ -794,7 +794,7 @@
         }
 
         .variant-modal h3 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
             font-style: italic;
             color: var(--pink-dark);
             margin-bottom: 6px;
@@ -812,7 +812,7 @@
             border: 2px solid var(--pink-border);
             background: #fff;
             color: var(--pink-dark);
-            font-family: 'Poppins', sans-serif;
+            font-family: 'Jost', sans-serif;
             font-weight: 600;
             font-size: 13px;
             padding: 9px 20px;
@@ -995,7 +995,184 @@
         }
 
         .brand{font-family:var(--font-head);font-size:1.4rem;font-weight:700;letter-spacing:.01em;text-decoration:none;color:var(--charcoal);display:inline-flex;align-items:center;gap:.6rem}
-    </style>
+    
+/* ===== THEME v5: bright pink, gold only on edges (old --pink-* names hold the new palette) ===== */
+:root{--pink-light:#fff0f6;--pink-soft:#ffd3e6;--pink-border:#ffc0da;--pink-main:#ff5fa2;--pink-deep:#ec2f85;--pink-dark:#c4156b;--pink-text:#a03a68;--ink:#5e2142;--gold:#c9962f;--gold-lt:#f3d58a;
+--shadow-soft:0 6px 18px rgba(255,95,162,.28);--shadow-hover:0 14px 28px rgba(236,47,133,.38);--radius:25px}
+body{background:linear-gradient(180deg,#ffe6f1 0%,#fff6fa 100%)}
+/* gold chain frame around the page edge */
+body::before{content:"";position:fixed;inset:0;z-index:120;pointer-events:none;padding:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 0/24px 10px;box-shadow:inset 0 0 0 1px rgba(201,150,47,.9);
+-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude;animation:drift 8s linear infinite}
+@keyframes drift{to{background-position:24px 0}}
+@keyframes shine{to{background-position:-200% center}}
+@keyframes sweep{0%{left:-60%;opacity:1}100%{left:135%;opacity:1}}
+@keyframes twk{0%,100%{opacity:.25;transform:scale(.55)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes artf{50%{transform:translateY(-8px)}}
+.twk{transform-box:fill-box;transform-origin:center;animation:twk 2.6s ease-in-out infinite}
+.fl{transform-box:fill-box;transform-origin:center;animation:floaty 5s ease-in-out infinite}
+.art-float{animation:artf 7s ease-in-out infinite}
+/* headings + logo: gold shimmer (unchanged behaviour) */
+.logo,.section-title,.hero h1,.bag-inner h2{background:linear-gradient(100deg,#9a6a16 20%,#e9bd57 45%,#c9962f 55%,#9a6a16 80%) 0 0/200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+.logo{font-size:32px;font-style:normal;letter-spacing:7px}
+.logo::after{content:none}
+.brand::after{content:"🎀";font-size:22px;margin-left:-2px}
+h1,h2,h3,.logo{font-weight:600}
+/* header / footer / sections: patterned gold edges */
+header{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 100%/24px 10px no-repeat,rgba(255,214,232,.94);background-repeat:repeat-x;padding-bottom:22px;border-bottom:1px solid var(--gold)}
+nav a{font-weight:500}
+.hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 calc(100% - 16px)/24px 10px repeat-x,radial-gradient(circle at 15% 30%,rgba(255,255,255,.6),transparent 40%),linear-gradient(135deg,#ffb0d0 0%,#ffcfe4 50%,#ffe3ef 100%);text-align:left;padding:70px 5% 120px}
+.hero::before{top:8%;left:3%}.hero::after{bottom:14%;right:3%}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;max-width:1100px;margin:0 auto;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,5.6vw,68px);line-height:1.1}
+.hero p{margin-left:0}
+.hero-badge{border:1px solid var(--gold);text-transform:none}
+.hero-art{animation:fadeUp .9s ease .3s both}
+.hero-art svg{display:block;width:100%;max-width:440px;margin:0 auto;filter:drop-shadow(0 22px 28px rgba(196,21,107,.28))}
+.testimonials{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 18px/24px 10px repeat-x,linear-gradient(135deg,var(--pink-soft),#ffeaf3)}
+footer{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 18px/24px 10px repeat-x,linear-gradient(135deg,#ff5fa2,#e8307f);border-top:1px solid var(--gold)}
+.section-title{font-size:clamp(34px,5vw,48px)}
+.section-title::before{content:none}
+.section-title::after{content:"";display:block;width:160px;height:12px;margin:10px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='12' viewBox='0 0 160 12'%3E%3Cpath d='M0 6H70M90 6H160' stroke='%23c9962f' stroke-width='.8'/%3E%3Cpath d='M80 0L86 6 80 12 74 6Z' fill='%23c9962f'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.section-subtitle::before{content:"🌸 "}
+/* gold outlines */
+.product-card,.badge-card,.testimonial-card{position:relative;border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#f6dc94,#c9962f 50%,#f0cf7a) border-box}
+.product-card:hover{box-shadow:var(--shadow-hover)}
+.product-card::before,.product-card::after{content:"";position:absolute;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' fill='none' stroke='%23c9962f' stroke-width='1.2'%3E%3Cpath d='M1 25V13Q1 1 13 1H25'/%3E%3Cpath d='M6 25V15Q6 6 15 6H25' stroke-opacity='.5'/%3E%3C/svg%3E") no-repeat;z-index:3;pointer-events:none;top:10px;left:10px;transition:transform .4s}
+.product-card::after{top:auto;left:auto;bottom:10px;right:10px;transform:rotate(180deg)}
+.product-card:hover::before{transform:translate(-3px,-3px)}.product-card:hover::after{transform:rotate(180deg) translate(-3px,-3px)}
+.testimonial-card::before{position:absolute}
+.tag-new{margin:12px 0 0 14px}.tag-sale{margin:12px 14px 0 0}
+.badge-card span{width:54px;height:54px;line-height:50px;border-radius:50%;border:1.5px solid var(--gold);background:var(--pink-light);margin:0 auto 8px;font-size:24px}
+.about-highlight{border:2px dashed var(--gold)}
+.variant-modal,.confirm-card{border:3px solid transparent;background:linear-gradient(#fff5f9,#fff5f9) padding-box,linear-gradient(135deg,#f6dc94,#c9962f 50%,#f0cf7a) border-box}
+.mobile-menu{border-right:1px solid var(--gold)}
+#backToTop{border:2px solid var(--gold-lt)}
+/* button shimmer on hover, focus and active */
+.btn,.cart-icon,.whatsapp-btn,.tab-btn,.variant-opt{position:relative;overflow:hidden}
+.btn::after,.cart-icon::after,.whatsapp-btn::after,.tab-btn::after,.variant-opt::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.8),transparent);transform:skewX(-20deg);pointer-events:none;opacity:0}
+.tab-btn:not(.active)::after,.variant-opt:not(.selected)::after,.btn-outline::after{background:linear-gradient(100deg,transparent,rgba(243,200,110,.75),transparent)}
+.btn:hover::after,.btn:focus::after,.btn:active::after,.cart-icon:hover::after,.cart-icon:focus::after,.cart-icon:active::after,.whatsapp-btn:hover::after,.whatsapp-btn:focus::after,.whatsapp-btn:active::after,.tab-btn:hover::after,.tab-btn:focus::after,.tab-btn:active::after,.variant-opt:hover::after,.variant-opt:focus::after,.variant-opt:active::after{animation:sweep .9s ease}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+/* ===== BAG MODAL ===== */
+.bag-stage{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:80px 16px 24px;background:rgba(94,33,66,.55);backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.bag-stage.open{opacity:1;visibility:visible}
+.bag{position:relative;width:min(440px,100%);height:min(640px,calc(100vh - 120px));filter:drop-shadow(0 26px 34px rgba(94,33,66,.45))}
+.bag-stage.open .bag{animation:bagIn .55s cubic-bezier(.2,1.2,.4,1) both}
+@keyframes bagIn{from{opacity:0;transform:translateY(70px) scale(.7)}to{opacity:1;transform:none}}
+.bag-handles{position:absolute;left:50%;bottom:calc(100% - 4px);width:64%;transform:translateX(-50%);transform-origin:50% 100%;overflow:visible;pointer-events:none}
+.bag-handles .hd{stroke:#d9a93e;stroke-width:5}.bag-handles .hd2{stroke:#a87a24;stroke-width:4}
+.bag-stage.open .bag-handles{animation:handles .7s cubic-bezier(.2,1.3,.4,1) .9s both}
+@keyframes handles{from{transform:translateX(-50%) scaleY(.15)}to{transform:translateX(-50%) scaleY(1)}}
+.bag-body{position:absolute;inset:0;padding:3px;background:linear-gradient(160deg,#f6dc94,#c9962f 45%,#f0cf7a);clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,16px 100%);perspective:1000px}
+.bag-inner{position:absolute;inset:3px;display:flex;flex-direction:column;padding:30px 30px 34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 8px/24px 10px repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 calc(100% - 8px)/24px 10px repeat-x,linear-gradient(170deg,#fff7fb,#ffe0ee);clip-path:polygon(0 0,100% 0,calc(100% - 13px) 100%,13px 100%);overflow:hidden}
+.bag-stage.open .bag-inner{animation:reveal .6s ease 1.1s both}
+@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.bag-charm{text-align:center;font-size:22px;line-height:1;margin-bottom:2px}
+.bag-inner h2{font-size:34px;font-style:italic;margin-bottom:12px;text-align:center}
+.bag-inner .close-cart{position:absolute;top:18px;right:30px;float:none;z-index:2}
+.bag-inner .cart-items{flex:1;min-height:70px}
+.bag-cover{position:absolute;inset:0;z-index:5;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 10px/24px 10px repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 calc(100% - 20px)/24px 10px repeat-x,linear-gradient(170deg,#ff86b6,#e8307f);border-bottom:3px solid var(--gold);transform-origin:50% 0}
+.bag-cover::before{content:"";position:absolute;inset:26px 14px;border:1px solid rgba(243,213,138,.95)}
+.bag-cover .rib{position:absolute;left:50%;top:0;bottom:0;width:34px;margin-left:-17px;background:linear-gradient(90deg,#c9962f,#f6dc94,#c9962f)}
+.bag-cover .knot{position:absolute;left:50%;top:42%;width:58px;height:58px;margin:-29px 0 0 -29px;transform:rotate(45deg);background:linear-gradient(135deg,#f9e7b0,#c9962f);border:2px solid #9a6a16;box-shadow:0 4px 10px rgba(94,33,66,.4)}
+.bag-stage.open .bag-cover .knot{animation:knotOut .35s ease .45s forwards}
+.bag-stage.open .bag-cover .rib{animation:ribOut .4s ease .6s forwards}
+.bag-stage.open .bag-cover{animation:coverOpen .65s cubic-bezier(.5,0,.3,1) .8s forwards}
+@keyframes knotOut{to{transform:rotate(225deg) scale(0);opacity:0}}
+@keyframes ribOut{to{transform:translateY(-105%)}}
+@keyframes coverOpen{to{transform:rotateX(-105deg);opacity:0}}
+/* ===== OWNER ===== */
+.own-tools{position:absolute;right:12px;bottom:12px;z-index:4;display:flex;gap:8px}
+.own-tools button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--gold);background:#fff;color:var(--pink-deep);cursor:pointer;font-size:15px}
+.own-tools button:hover{background:var(--pink-deep);color:#fff}
+#ownerBar{position:fixed;left:25px;bottom:88px;z-index:160;display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#fff;border:1.5px solid var(--gold);padding:8px 10px;border-radius:20px;font-size:12px;color:var(--pink-text);max-width:calc(100vw - 50px)}
+#ownerBar button,.om button{font-family:inherit;cursor:pointer;border:1.5px solid var(--pink-main);background:#fff;color:var(--pink-deep);padding:8px 16px;border-radius:30px;font-size:13px;font-weight:500}
+#ownerBar button.go,.om button.go{background:linear-gradient(135deg,var(--pink-main),var(--pink-deep));color:#fff;border-color:transparent}
+.om{position:fixed;inset:0;z-index:600;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(94,33,66,.6)}
+.om.show{display:flex}
+.om-box{width:min(420px,100%);max-height:92vh;overflow:auto;background:linear-gradient(#fff5f9,#fff5f9) padding-box,linear-gradient(135deg,#f6dc94,#c9962f 50%,#f0cf7a) border-box;border:3px solid transparent;border-radius:25px;padding:26px;color:var(--ink)}
+.om-box h3{font-size:28px;font-style:italic;color:var(--pink-dark);margin-bottom:14px}
+.om-box label{display:block;font-size:12px;color:var(--pink-text);margin:10px 0 4px}
+.om-box input,.om-box select{width:100%;padding:10px 14px;background:#fff;border:2px solid var(--pink-border);border-radius:14px;color:var(--ink);font-family:inherit;font-size:14px}
+.om-box .row{display:flex;gap:10px}.om-box .row>div{flex:1}
+.om-box .acts{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.om-box .prev{width:84px;height:84px;object-fit:cover;border:2px solid var(--gold);border-radius:14px;margin-top:8px;display:none}
+@media (max-width:860px){.hero{text-align:center}.hero-grid{grid-template-columns:1fr}.hero p{margin:0 auto 35px}.hero-art svg{max-width:320px}}
+@media (max-width:720px){.logo{font-size:24px;letter-spacing:4px}.bag-inner{padding:26px 20px 30px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+
+/* ===== BAG v2 ===== */
+.bag-stage{--pt:clamp(80px,15vh,140px);padding:var(--pt) 16px 30px}
+.bag{width:min(940px,96vw);height:min(740px,calc(100vh - var(--pt) - 40px))}
+.bag-handles{width:42%}
+.bag-body{clip-path:none;border-radius:26px 26px 70px 70px}
+.bag-cover{border-radius:inherit}
+.bag-inner{clip-path:none;border-radius:23px 23px 67px 67px;overflow-y:auto;overflow-x:hidden;padding:30px 34px 46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 8px/24px 10px repeat-x,linear-gradient(170deg,#fff7fb,#ffe0ee)}
+.bag-inner>*{flex-shrink:0}
+.bag-inner .close-cart{right:34px}
+.bag-inner .cart-items{flex:1}
+.bag-inner .checkout-form{display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin-top:4px}
+.bag-inner .checkout-form .delivery-option,.bag-inner .checkout-form #custAddress,.bag-inner .checkout-form .whatsapp-btn{grid-column:1/-1}
+/* sideways card track */
+.holo-wrap{position:relative;display:flex;align-items:center}
+.holo-wrap .cart-items{display:flex;gap:18px;justify-content:safe center;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding:0 44px;padding:6px 44px 14px;min-height:150px;margin:0;scrollbar-width:thin;scrollbar-color:#c9962f transparent}
+.cart-items .empty-msg{flex:1;margin:40px 0;text-align:center}
+.hnav{position:absolute;top:38%;z-index:3;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--gold);background:#fff;color:var(--pink-deep);font-size:22px;line-height:1;cursor:pointer;box-shadow:var(--shadow-soft)}
+.hnav.prev{left:0}.hnav.next{right:0}.hnav:hover{background:var(--pink-deep);color:#fff}
+.hcard{flex:0 0 min(272px,76%);scroll-snap-align:center;border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#f6dc94,#c9962f 50%,#f0cf7a) border-box;border-radius:22px;padding:10px 10px 14px;text-align:center}
+.h-name{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600;color:var(--pink-dark);margin:10px 4px 2px;line-height:1.2}
+.h-meta{font-size:13px;color:var(--pink-text);margin-bottom:8px}
+.h-qty{display:inline-block;min-width:36px;font-weight:600;color:var(--pink-dark)}
+/* hologram */
+.holo{position:relative;height:215px;border-radius:16px;overflow:hidden;border:1px solid rgba(243,213,138,.7);background:radial-gradient(ellipse 80% 55% at 50% 100%,rgba(110,90,255,.55),transparent 70%),linear-gradient(180deg,#1b0c33,#0b0416)}
+.h-disc{position:absolute;left:50%;bottom:12px;width:78%;height:34px;transform:translateX(-50%)}
+.h-disc b{position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse,rgba(160,255,245,.95) 0,rgba(190,130,255,.65) 45%,rgba(120,80,255,.1) 72%,transparent 74%);box-shadow:0 0 26px 4px rgba(120,255,240,.55),0 0 50px rgba(255,95,200,.35)}
+.h-disc i{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(160,255,245,.8);opacity:0}
+.h-disc i+i{border-color:rgba(255,150,230,.8)}
+.h-beam{position:absolute;left:50%;bottom:26px;width:70%;height:78%;transform:translateX(-50%);transform-origin:50% 100%;clip-path:polygon(16% 100%,84% 100%,100% 0,0 0);background:linear-gradient(0deg,rgba(140,255,240,.4),rgba(170,120,255,.1) 60%,transparent)}
+.h-proj{position:absolute;left:50%;bottom:30px;width:62%;aspect-ratio:1;transform:translateX(-50%);transform-origin:50% 100%}
+.h-img{position:absolute;inset:0;border-radius:12px;background:var(--img) center/cover no-repeat;opacity:.9;filter:saturate(1.25) contrast(1.08) drop-shadow(0 0 10px rgba(120,255,240,.8));-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 100%)}
+.h-img::before,.h-img::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.h-img::before{background:var(--img) center/cover;transform:translateX(-3px);mix-blend-mode:screen;opacity:.45;filter:hue-rotate(150deg) saturate(2)}
+.h-img::after{background:linear-gradient(135deg,rgba(0,255,230,.45),rgba(255,0,200,.35));mix-blend-mode:color}
+.noimg .h-img{background:none}.noimg .h-img::before{content:"✦";display:grid;place-items:center;font-size:60px;color:#9ff;background:none;filter:none;mix-blend-mode:normal;opacity:.9;transform:none}.noimg .h-img::after{content:none}
+.h-scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 3px);overflow:hidden}
+.h-scan::after{content:"";position:absolute;left:0;right:0;top:0;height:40px;background:linear-gradient(180deg,transparent,rgba(140,255,240,.2),transparent)}
+/* the growth sequence: disc lights up, beam rises, product grows out of the disc */
+.bag-stage.open .h-disc{animation:discOn .5s ease calc(1.35s + var(--i)*.15s) both}
+.bag-stage.open .h-disc i{animation:ripple 2.4s ease-out calc(1.9s + var(--i)*.15s) infinite}
+.bag-stage.open .h-disc i+i{animation-delay:calc(3.1s + var(--i)*.15s)}
+.bag-stage.open .h-beam{animation:beamOn .6s ease calc(1.6s + var(--i)*.15s) both}
+.bag-stage.open .h-proj{animation:holoGrow .95s cubic-bezier(.2,.9,.3,1) calc(1.75s + var(--i)*.15s) both}
+.bag-stage.open .h-img{animation:sway 6s ease-in-out calc(2.7s + var(--i)*.15s) infinite alternate,flick 4s steps(1) infinite}
+.bag-stage.open .h-scan::after{animation:scanY 3.2s linear infinite}
+.bag-stage.open .hcard.grown .h-disc,.bag-stage.open .hcard.grown .h-beam,.bag-stage.open .hcard.grown .h-proj{animation:none}
+@keyframes discOn{from{opacity:0;transform:translateX(-50%) scale(0)}to{opacity:1;transform:translateX(-50%) scale(1)}}
+@keyframes beamOn{from{opacity:0;transform:translateX(-50%) scaleY(0)}to{opacity:1;transform:translateX(-50%) scaleY(1)}}
+@keyframes holoGrow{0%{opacity:0;clip-path:inset(100% 0 0 0);transform:translateX(-50%) scale(.3,.08);filter:brightness(3)}60%{opacity:1;clip-path:inset(0);transform:translateX(-50%) scale(1.06);filter:brightness(1.6)}100%{opacity:1;clip-path:inset(0);transform:translateX(-50%) scale(1);filter:none}}
+@keyframes ripple{from{transform:scale(.5);opacity:.9}to{transform:scale(1.25);opacity:0}}
+@keyframes sway{from{transform:perspective(500px) rotateY(-14deg)}to{transform:perspective(500px) rotateY(14deg)}}
+@keyframes flick{0%,94%,100%{opacity:.9}95%{opacity:.5}97%{opacity:.95}98%{opacity:.6}}
+@keyframes scanY{from{transform:translateY(-40px)}to{transform:translateY(240px)}}
+@media (max-width:560px){.bag-inner .checkout-form{grid-template-columns:1fr}.bag-inner{padding:26px 16px 40px}.holo{height:190px}.hcard{flex-basis:80%}.holo-wrap .cart-items{padding:6px 30px 14px}}
+
+/* ===== About section: photo background ===== */
+.about{max-width:none;margin:0;padding:110px 8% 120px;min-height:520px;position:relative;isolation:isolate;border-radius:70px 70px 0 0;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 18px/24px 10px repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 calc(100% - 28px)/24px 10px repeat-x,
+radial-gradient(ellipse 60% 80% at 50% 50%,rgba(255,240,246,.9),rgba(255,240,246,.55) 60%,rgba(255,226,238,.25)),
+url(img/about-bg.webp) 50% 38%/cover no-repeat}
+.about>*{max-width:760px;margin-left:auto;margin-right:auto}
+.about p{color:#7d2a52;font-weight:400}
+.about-highlight{background:rgba(255,255,255,.88)}
+@media (min-width:1000px) and (hover:hover){.about{background-attachment:scroll,scroll,scroll,fixed}}
+@media (max-width:720px){.about{padding:80px 6% 90px;border-radius:40px 40px 0 0}}
+/* ===== Cursor: pink arrow with gold edge, heart on clickable things, sparkle trail ===== */
+*{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M5 3V25L10.5 19.8 14.6 28.5 18.6 26.6 14.6 18H22Z' fill='%23ff5fa2' stroke='%23c9962f' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M8 8V15' stroke='%23fff' stroke-opacity='.7' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") 5 3,auto!important}
+a,button,label,select,summary,[onclick],input[type=checkbox],input[type=radio],input[type=file]{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M16 28C16 28 3 20 3 11.5C3 7 6.3 4.5 9.8 4.5C12.5 4.5 14.8 5.9 16 8.3C17.2 5.9 19.5 4.5 22.2 4.5C25.7 4.5 29 7 29 11.5C29 20 16 28 16 28Z' fill='%23ff5fa2' stroke='%23c9962f' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M8 10C8 8.5 9 7.8 10.2 7.8' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E") 16 15,pointer!important}
+input[type=text],input[type=tel],input[type=email],input[type=password],input[type=number]{cursor:text!important}
+.trail{position:fixed;z-index:9999;pointer-events:none;color:#c9962f;font-size:12px;line-height:1;opacity:.9;transform:translate(-50%,-50%);animation:trail .8s ease-out forwards}
+@keyframes trail{to{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + 22px)) scale(.4)}}
+</style>
 </head>
 <body>
 
@@ -1041,12 +1218,33 @@
     </nav>
 
     <!-- ================= Hero ================= -->
-    <section class="hero" id="home">
-        <div class="hero-badge">✨ New Collection Out Now ✨</div>
-        <h1>Pretty Hair, <em>Happy You</em></h1>
-        <p>Scrunchies, claw clips, waist beads, perfumes &amp; jewelry — everything a queen needs 👑</p>
-        <a href="#shop" class="btn">Shop Now 💕</a>
-    </section>
+    <section class="hero" id="home"><div class="hero-grid"><div class="hero-copy"><div class="hero-badge">✨ New Collection Out Now ✨</div><h1>Adorned in Quiet Luxury</h1><p>Hair accessories, waist beads, perfumes and jewelry for women who dress with intention.</p><a href="#shop" class="btn">Shop Now 💕</a></div><div class="hero-art"><svg viewBox="0 0 420 470" role="img" aria-label="Illustration of a pearl necklace, drop earrings, satin bow and perfume in a gold arch">
+<defs>
+<linearGradient id="haA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd3e6"/><stop offset="1" stop-color="#ff8fbc"/></linearGradient>
+<linearGradient id="haG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc94"/><stop offset=".5" stop-color="#c9962f"/><stop offset="1" stop-color="#f0cf7a"/></linearGradient>
+<radialGradient id="haP" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fbe9ef"/><stop offset="1" stop-color="#e2bccb"/></radialGradient>
+<linearGradient id="haB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff86b6"/><stop offset="1" stop-color="#e02a7e"/></linearGradient>
+<linearGradient id="haGl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#ffb3d1" stop-opacity=".9"/></linearGradient>
+</defs>
+<g class="art-float">
+<path d="M60 440V190A150 150 0 0 1 360 190V440Z" fill="url(#haA)" stroke="url(#haG)" stroke-width="6"/>
+<path d="M76 436V190A134 134 0 0 1 344 190V436Z" fill="none" stroke="#c9962f" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 9"/>
+<path d="M90 436V190A120 120 0 0 1 330 190V436Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1"/>
+<g stroke="#c9962f" stroke-width="2"><path d="M175 56V80M245 56V80"/></g>
+<circle cx="175" cy="55" r="3.5" fill="url(#haG)"/><circle cx="245" cy="55" r="3.5" fill="url(#haG)"/>
+<path d="M175 80C164 98 164 114 175 120C186 114 186 98 175 80Z" fill="url(#haB)" stroke="#c9962f"/>
+<path d="M245 80C234 98 234 114 245 120C256 114 256 98 245 80Z" fill="url(#haB)" stroke="#c9962f"/>
+<circle cx='105.0' cy='200.0' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='118.1' cy='215.2' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='131.2' cy='228.4' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='144.4' cy='239.6' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='157.5' cy='248.8' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='170.6' cy='255.9' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='183.8' cy='260.9' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='196.9' cy='264.0' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='210.0' cy='265.0' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='223.1' cy='264.0' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='236.2' cy='260.9' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='249.4' cy='255.9' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='262.5' cy='248.8' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='275.6' cy='239.6' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='288.8' cy='228.4' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='301.9' cy='215.2' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/><circle cx='315.0' cy='200.0' r='7.5' fill='url(#haP)' stroke='#e6c6d2' stroke-width='.6'/>
+<g transform="translate(0 -6)">
+<path d="M150 365C110 325 78 350 90 385C100 412 135 392 150 365Z" fill="url(#haB)"/><path d="M150 365C190 325 222 350 210 385C200 412 165 392 150 365Z" fill="url(#haB)"/>
+<path d="M148 368L118 432L138 422L146 440Z" fill="#e02a7e"/><path d="M152 368L182 432L162 422L154 440Z" fill="#e02a7e"/>
+<path d="M104 362C112 350 124 352 134 362M196 362C188 350 176 352 166 362" stroke="#fff" stroke-opacity=".6" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="150" cy="367" rx="12" ry="14" fill="url(#haG)"/></g>
+<rect x="240" y="330" width="80" height="100" rx="20" fill="url(#haGl)" stroke="url(#haG)" stroke-width="2.5"/>
+<rect x="270" y="306" width="20" height="26" fill="url(#haG)"/><rect x="260" y="280" width="40" height="28" rx="9" fill="url(#haG)"/>
+<path d="M280 360C280 352 268 352 268 360C268 368 280 374 280 380C280 374 292 368 292 360C292 352 280 352 280 360Z" fill="#ff5fa2"/>
+<rect x="60" y="434" width="300" height="12" rx="6" fill="url(#haG)"/>
+</g><g transform='translate(98 100) scale(1.0)'><path class='twk' style='animation-delay:0.0s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(328 112) scale(1.2)'><path class='twk' style='animation-delay:0.6s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(210 160) scale(0.8)'><path class='twk' style='animation-delay:1.2s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(118 262) scale(0.9)'><path class='twk' style='animation-delay:1.8s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(322 258) scale(1.0)'><path class='twk' style='animation-delay:0.3s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(205 318) scale(0.7)'><path class='twk' style='animation-delay:1.5s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(52 48) scale(0.8)'><path class='twk' style='animation-delay:0.9s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(372 60) scale(0.7)'><path class='twk' style='animation-delay:2.1s' d='M0 -12Q2 -2 12 0Q2 2 0 12Q-2 2 -12 0Q-2 -2 0 -12Z' fill='#c9962f'/></g><g transform='translate(34 150) scale(1.3)'><path class='fl' style='animation-delay:0.0s' d='M0 4C0 -4 -10 -4 -10 2C-10 8 0 13 0 16C0 13 10 8 10 2C10 -4 0 -4 0 4Z' fill='#ff5fa2'/></g><g transform='translate(392 170) scale(1.1)'><path class='fl' style='animation-delay:1.0s' d='M0 4C0 -4 -10 -4 -10 2C-10 8 0 13 0 16C0 13 10 8 10 2C10 -4 0 -4 0 4Z' fill='#ff5fa2'/></g><g transform='translate(388 330) scale(1.4)'><path class='fl' style='animation-delay:0.5s' d='M0 4C0 -4 -10 -4 -10 2C-10 8 0 13 0 16C0 13 10 8 10 2C10 -4 0 -4 0 4Z' fill='#ff5fa2'/></g><g transform='translate(30 320) scale(1.0)'><path class='fl' style='animation-delay:1.5s' d='M0 4C0 -4 -10 -4 -10 2C-10 8 0 13 0 16C0 13 10 8 10 2C10 -4 0 -4 0 4Z' fill='#ff5fa2'/></g><g transform='translate(210 18) scale(0.9)'><path class='fl' style='animation-delay:0.8s' d='M0 4C0 -4 -10 -4 -10 2C-10 8 0 13 0 16C0 13 10 8 10 2C10 -4 0 -4 0 4Z' fill='#ff5fa2'/></g></svg></div></div></section>
 
     <!-- ================= Trust Badges ================= -->
     <div class="badges">
@@ -1124,33 +1322,31 @@
        target="_blank">💬</a>
     <button id="backToTop" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Back to top">↑</button>
 
-    <!-- ================= Cart Panel ================= -->
-    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
-
-    <div class="cart-panel" id="cartPanel">
-        <div>
-            <h2>Your Bag 🛍️ <button class="close-cart" onclick="toggleCart()">✕</button></h2>
-        </div>
-
-        <div class="cart-items" id="cartItems"></div>
-        <button class="clear-cart-btn" onclick="clearCart()">Clear bag 🗑️</button>
-        <div id="cartSummary"></div>
-
-        <div class="checkout-form">
-            <input type="text" id="custName" placeholder="Your Full Name *">
-            <input type="tel" id="custPhone" placeholder="Your Phone Number *">
-            
-            <!-- Optional Delivery Toggle -->
-            <label class="delivery-option">
-                <input type="checkbox" id="needDelivery" onchange="toggleAddressVisibility()">
-                Add Delivery (₦2,000) 🚚
-            </label>
-            
-            <input type="text" id="custAddress" placeholder="Delivery Address *" style="display: none;">
-            
-            <button class="whatsapp-btn" onclick="checkoutViaWhatsApp()">
-                💖 Confirm Order via WhatsApp
-            </button>
+    <!-- ================= Bag Modal ================= -->
+    <div class="bag-stage" id="bagStage" onclick="if(event.target===this)toggleCart()">
+        <div class="bag" role="dialog" aria-modal="true" aria-label="Your bag">
+            <svg class="bag-handles" viewBox="0 0 300 90" fill="none" stroke-linecap="round">
+                <path class="hd" d="M88 90C88 8 212 8 212 90"/>
+                <path class="hd hd2" d="M64 90C64 -14 236 -14 236 90"/>
+            </svg>
+            <div class="bag-body"><div class="bag-inner">
+                <button class="close-cart" onclick="toggleCart()" aria-label="Close bag">✕</button>
+                <div class="bag-charm">🎀</div><h2>Your Bag</h2>
+                <div class="holo-wrap"><button class="hnav prev" onclick="bagScroll(-1)" aria-label="Previous">‹</button><div class="cart-items" id="cartItems"></div><button class="hnav next" onclick="bagScroll(1)" aria-label="Next">›</button></div>
+                <button class="clear-cart-btn" onclick="clearCart()">Clear bag 🗑️</button>
+                <div id="cartSummary"></div>
+                <div class="checkout-form">
+                    <input type="text" id="custName" placeholder="Your full name *">
+                    <input type="tel" id="custPhone" placeholder="Your phone number *">
+                    <label class="delivery-option">
+                        <input type="checkbox" id="needDelivery" onchange="toggleAddressVisibility()">
+                        Add Delivery (₦2,000) 🚚
+                    </label>
+                    <input type="text" id="custAddress" placeholder="Delivery address *" style="display:none;">
+                    <button class="whatsapp-btn" onclick="checkoutViaWhatsApp()">💖 Confirm Order via WhatsApp</button>
+                </div>
+            </div>
+            <div class="bag-cover"><i class="rib"></i><i class="knot"></i></div></div>
         </div>
     </div>
 
@@ -1186,6 +1382,170 @@
     <!-- Toast notification -->
     <div class="toast" id="toast"></div>
 
+   <script>
+const _holoSeen = new Set();
+function bagScroll(d) {
+    const t = document.getElementById("cartItems"), c = t.querySelector(".hcard");
+    t.scrollBy({ left: d * ((c ? c.offsetWidth : 260) + 18), behavior: "smooth" });
+}
+function holoCards() {
+    const open = document.getElementById("bagStage").classList.contains("open");
+    return cart.map((item, i) => {
+        const p = PRODUCTS.find(x => item.name === x.name || item.name.startsWith(x.name + " ("));
+        const seen = _holoSeen.has(item.name);
+        if (open) _holoSeen.add(item.name);
+        return `<div class="hcard${seen ? " grown" : ""}" style="--i:${i}">
+            <div class="holo${p ? "" : " noimg"}" ${p ? `style='--img:url("${encodeURI(p.img)}")'` : ""}>
+                <div class="h-beam"></div>
+                <div class="h-proj"><div class="h-img"></div></div>
+                <div class="h-disc"><b></b><i></i><i></i></div>
+                <div class="h-scan"></div>
+            </div>
+            <div class="h-name">${item.name}</div>
+            <div class="h-meta">${formatMoney(item.price)} × ${item.qty} = ${formatMoney(item.price * item.qty)}</div>
+            <div class="qty-controls">
+                <button onclick="changeQty(${i}, -1)" aria-label="Remove one">−</button>
+                <span class="h-qty">${item.qty}</span>
+                <button onclick="changeQty(${i}, 1)" aria-label="Add one">+</button>
+            </div>
+        </div>`;
+    }).join("");
+}
+</script>
+   <script>
+/* ===== OWNER MODE =====
+   Fill in the two Supabase values to make edits live for every visitor (see README steps).
+   Leave them empty to test locally: edits then stay on this device only, gate = localPin. */
+const CONFIG = { supabaseUrl: "https://gdmgbpdzxfmuuqjpssyz.supabase.co", supabaseKey: "sb_publishable_groy2iC8Zp6DrTEcxWwGnw_390ai6-0", localPin: "2010" };
+const CLOUD = !!(CONFIG.supabaseUrl && CONFIG.supabaseKey);
+let isOwner = false, session = null;
+const $id = k => document.getElementById(k);
+
+function setProducts(arr) {
+    PRODUCTS.splice(0, PRODUCTS.length, ...arr);
+    PRODUCTS.forEach((p, i) => {
+        p.id = p.id || "p" + i + Math.random().toString(36).slice(2, 5);
+        if (!CATEGORIES.some(c => c.id === p.category))
+            CATEGORIES.push({ id: p.category, label: p.category.replace(/\b\w/g, c => c.toUpperCase()) });
+    });
+    renderTabs(); renderProducts();
+}
+async function loadProducts() {
+    try {
+        if (CLOUD) {
+            const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/store?id=eq.1&select=data`, { headers: { apikey: CONFIG.supabaseKey } });
+            const j = await r.json();
+            if (Array.isArray(j[0]?.data) && j[0].data.length) setProducts(j[0].data);
+        } else {
+            const l = JSON.parse(localStorage.getItem("tolz_products"));
+            if (Array.isArray(l) && l.length) setProducts(l);
+        }
+    } catch (e) {}
+}
+async function persist() {
+    if (!CLOUD) {
+        try { localStorage.setItem("tolz_products", JSON.stringify(PRODUCTS)); return true; }
+        catch (e) { showToast("Storage is full. Use a smaller photo."); return false; }
+    }
+    try {
+        const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/store?id=eq.1`, {
+            method: "PATCH",
+            headers: { apikey: CONFIG.supabaseKey, Authorization: "Bearer " + session.access_token, "Content-Type": "application/json", Prefer: "return=minimal" },
+            body: JSON.stringify({ data: PRODUCTS })
+        });
+        if (r.status === 401) { setOwner(false); showToast("Session expired. Sign in again."); return false; }
+        if (!r.ok) throw 0;
+        return true;
+    } catch (e) { showToast("Couldn't save. Check your connection."); return false; }
+}
+function ownerTools(p) {
+    return isOwner ? `<div class="own-tools"><button onclick="openProductForm('${p.id}')" title="Edit" aria-label="Edit ${p.name.replace(/"/g, "")}">✎</button><button onclick="removeProduct('${p.id}')" title="Remove" aria-label="Remove">✕</button></div>` : "";
+}
+function setOwner(v) {
+    isOwner = v;
+    $id("ownerBar")?.remove();
+    if (v) {
+        const b = document.createElement("div");
+        b.id = "ownerBar";
+        b.innerHTML = `<button class="go" onclick="openProductForm()">+ Add product</button><button onclick="setOwner(false)">Sign out</button>` +
+            (CLOUD ? "" : `<span>Test mode: edits stay on this device</span>`);
+        document.body.appendChild(b);
+    } else { sessionStorage.removeItem("tolz_sess"); session = null; }
+    renderProducts();
+}
+function omShow(html) {
+    let m = $id("ownerModal");
+    if (!m) { m = document.createElement("div"); m.id = "ownerModal"; m.className = "om"; m.onclick = e => { if (e.target === m) closeOwner(); }; document.body.appendChild(m); }
+    m.innerHTML = `<div class="om-box">${html}</div>`; m.classList.add("show");
+}
+function closeOwner() { $id("ownerModal")?.classList.remove("show"); }
+function openOwnerLogin() {
+    if (isOwner) return openProductForm();
+    omShow(`<h3>Owner sign in</h3>` + (CLOUD
+        ? `<label>Email</label><input id="ol_e" type="email" autocomplete="username"><label>Password</label><input id="ol_p" type="password" autocomplete="current-password">`
+        : `<label>Owner PIN</label><input id="ol_p" type="password" inputmode="numeric">`) +
+        `<div class="acts"><button onclick="closeOwner()">Cancel</button><button class="go" onclick="ownerLogin()">Sign in</button></div>`);
+    setTimeout(() => $id(CLOUD ? "ol_e" : "ol_p").focus(), 50);
+}
+async function ownerLogin() {
+    const pw = $id("ol_p").value;
+    if (!CLOUD) { if (pw !== CONFIG.localPin) return showToast("Wrong PIN"); closeOwner(); setOwner(true); return; }
+    try {
+        const r = await fetch(`${CONFIG.supabaseUrl}/auth/v1/token?grant_type=password`, { method: "POST", headers: { apikey: CONFIG.supabaseKey, "Content-Type": "application/json" }, body: JSON.stringify({ email: $id("ol_e").value.trim(), password: pw }) });
+        const j = await r.json();
+        if (!r.ok) return showToast("Email or password is incorrect");
+        session = j; sessionStorage.setItem("tolz_sess", JSON.stringify(j)); closeOwner(); setOwner(true);
+    } catch (e) { showToast("Couldn't reach the server"); }
+}
+function openProductForm(id) {
+    const p = PRODUCTS.find(x => x.id === id) || {};
+    const cats = [...new Set(CATEGORIES.map(c => c.id).filter(c => c !== "all"))];
+    omShow(`<h3>${id ? "Edit product" : "Add product"}</h3>
+        <label>Name</label><input id="pf_name" value="${(p.name || "").replace(/"/g, "&quot;")}">
+        <label>Category</label><input id="pf_cat" list="pf_cats" value="${p.category || ""}"><datalist id="pf_cats">${cats.map(c => `<option value="${c}">`).join("")}</datalist>
+        <div class="row"><div><label>Price (₦)</label><input id="pf_price" type="number" min="0" value="${p.price ? Math.round(p.price * NGN_RATE) : ""}"></div>
+        <div><label>Old price (₦, optional)</label><input id="pf_old" type="number" min="0" value="${p.oldPrice ? Math.round(p.oldPrice * NGN_RATE) : ""}"></div></div>
+        <label>Label</label><select id="pf_tag">${["", "NEW", "BESTSELLER"].map(t => `<option value="${t}" ${p.tag === t ? "selected" : ""}>${t || "None"}</option>`).join("")}</select>
+        <label>Photo ${id ? "(leave empty to keep current)" : ""}</label><input id="pf_img" type="file" accept="image/*" onchange="previewPf(this)">
+        <img class="prev" id="pf_prev" alt="" ${p.img ? `src="${p.img}" style="display:block"` : ""}>
+        <div class="acts"><button onclick="closeOwner()">Cancel</button><button class="go" onclick="saveProduct('${id || ""}')">Save</button></div>`);
+}
+function previewPf(inp) { const f = inp.files[0]; if (!f) return; const i = $id("pf_prev"); i.src = URL.createObjectURL(f); i.style.display = "block"; }
+function shrink(file) {
+    return new Promise((res, rej) => {
+        const img = new Image(), u = URL.createObjectURL(file);
+        img.onload = () => {
+            const k = Math.min(1, 700 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+            c.width = img.width * k; c.height = img.height * k;
+            c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+            URL.revokeObjectURL(u); res(c.toDataURL("image/jpeg", .78));
+        };
+        img.onerror = rej; img.src = u;
+    });
+}
+async function saveProduct(id) {
+    const name = $id("pf_name").value.trim(), cat = $id("pf_cat").value.trim().toLowerCase(),
+          price = +$id("pf_price").value, old = +$id("pf_old").value || 0;
+    if (!name || !cat || !(price > 0)) return showToast("Add a name, category and price");
+    let p = PRODUCTS.find(x => x.id === id); const isNew = !p;
+    if (isNew) p = { id: "p" + Date.now().toString(36), stars: 5 };
+    const file = $id("pf_img").files[0];
+    if (file) { try { p.img = await shrink(file); } catch (e) { return showToast("That photo couldn't be read"); } }
+    if (!p.img) return showToast("Add a photo");
+    const prev = p.price;
+    Object.assign(p, { name, category: cat, price: price / NGN_RATE, oldPrice: old > price ? old / NGN_RATE : 0, tag: $id("pf_tag").value });
+    if (p.sizes && prev != null) p.sizes.forEach(z => z.price = Math.max(0, z.price + p.price - prev));
+    if (isNew) PRODUCTS.unshift(p);
+    if (await persist()) { closeOwner(); setProducts([...PRODUCTS]); showToast(isNew ? "Product added" : "Product updated"); }
+}
+async function removeProduct(id) {
+    const i = PRODUCTS.findIndex(x => x.id === id);
+    if (i < 0 || !confirm(`Remove "${PRODUCTS[i].name}" from the shop?`)) return;
+    const [gone] = PRODUCTS.splice(i, 1);
+    if (await persist()) { setProducts([...PRODUCTS]); showToast("Product removed"); }
+    else PRODUCTS.splice(i, 0, gone);
+}
+</script>
    <script>
     /* =====================================================
        TOLZ STORE — JavaScript (v3)
@@ -1463,7 +1823,7 @@
 
         grid.innerHTML = visible.map((p, i) => `
             <div class="product-card" style="animation-delay:${i * 0.05}s">
-                <div class="img-wrap">
+                <div class="img-wrap">${ownerTools(p)}
                     ${p.tag ? `<span class="tag-new">${p.tag}</span>` : ""}
                     ${p.oldPrice ? '<span class="tag-sale">SALE</span>' : ""}
                     <img src="${p.img}" alt="${p.name}" class="product-img" loading="lazy">
@@ -1474,7 +1834,7 @@
                     ${p.oldPrice ? `<span class="old-price">${formatMoney(p.oldPrice)}</span>` : ""}
                     ${formatMoney(p.price)}
                 </div>
-                <button class="btn" onclick='openVariant(${JSON.stringify(p).replaceAll('"', "&quot;")})'>Add to Bag 🛍️</button>
+                <button class="btn" onclick="openVariant(PRODUCTS.find(x => x.id === '${p.id}'))">Add to Bag 🛍️</button>
             </div>
         `).join("");
     }
@@ -1501,9 +1861,10 @@
     // CART SYSTEM & OPTIONAL DELIVERY
     // ==================================================
     function toggleCart() {
-        document.getElementById("cartPanel").classList.toggle("open");
-        document.getElementById("cartOverlay").classList.toggle("show");
+        document.getElementById("bagStage").classList.toggle("open");
+        if (!document.getElementById("bagStage").classList.contains("open")) _holoSeen.clear();
         renderCart();
+        document.getElementById("cartItems").scrollLeft = 0;
     }
 
     function toggleAddressVisibility() {
@@ -1570,18 +1931,7 @@
             return;
         }
 
-        itemsDiv.innerHTML = cart.map((item, i) => `
-            <div class="cart-item">
-                <div>${item.name}
-                    <br><small>${formatMoney(item.price)} × ${item.qty}</small>
-                    <br><span class="item-line-total">= ${formatMoney(item.price * item.qty)}</span>
-                </div>
-                <div class="qty-controls">
-                    <button onclick="changeQty(${i}, -1)">−</button>
-                    <button onclick="changeQty(${i}, 1)">+</button>
-                </div>
-            </div>
-        `).join("");
+        itemsDiv.innerHTML = holoCards();
 
         const { subtotalNGN, deliveryNGN, isDeliverySelected } = cartTotals();
         const grandNGN = subtotalNGN + deliveryNGN;
@@ -1644,6 +1994,7 @@
         showToast("Opening WhatsApp… your order is almost there! 🚀");
 
         showConfirmation(orderNo, waUrl);
+        document.getElementById("bagStage").classList.remove("open");
 
         cart = [];
         saveState();
@@ -1692,6 +2043,36 @@
     renderTabs();
     renderProducts();
     renderCart();
+</script>
+<script>
+document.getElementById("cartItems").addEventListener("wheel", e => {
+    const t = e.currentTarget;
+    if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && t.scrollWidth > t.clientWidth) { t.scrollLeft += e.deltaY; e.preventDefault(); }
+}, { passive: false });
+</script>
+<script>
+/* ===== owner/bag startup ===== */
+setProducts([...PRODUCTS]);
+loadProducts();
+try { const t = JSON.parse(sessionStorage.getItem("tolz_sess")); if (CLOUD && t && t.expires_at * 1000 > Date.now()) { session = t; setOwner(true); } } catch (e) {}
+let _taps = 0, _tt;
+document.querySelector(".brand").addEventListener("click", () => { _taps++; clearTimeout(_tt); _tt = setTimeout(() => _taps = 0, 1500); if (_taps >= 5) { _taps = 0; openOwnerLogin(); } });
+const _hash = () => { if (location.hash === "#owner") { history.replaceState(null, "", location.pathname); openOwnerLogin(); } };
+window.addEventListener("hashchange", _hash); _hash();
+document.addEventListener("keydown", e => { if (e.key === "Escape") { $id("bagStage").classList.remove("open"); closeOwner(); } });
+</script>
+<script>
+(function(){
+    if(!matchMedia("(hover:hover) and (pointer:fine)").matches||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+    let last=0;const g=["✦","✦","♡"];
+    addEventListener("mousemove",e=>{
+        const n=performance.now();if(n-last<70)return;last=n;
+        const t=document.createElement("span"),c=g[Math.random()*3|0];
+        t.className="trail";t.textContent=c;if(c==="♡")t.style.color="#ff5fa2";
+        t.style.left=e.clientX+"px";t.style.top=e.clientY+"px";t.style.setProperty("--dx",(Math.random()*30-15)+"px");
+        document.body.appendChild(t);setTimeout(()=>t.remove(),800);
+    },{passive:true});
+})();
 </script>
 </body>
 </html>
