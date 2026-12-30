@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>(function(){var t="pink";try{t=localStorage.getItem("tolz_theme")||"pink"}catch(e){}if(!/^(white|black|pink)$/.test(t))t="pink";document.documentElement.setAttribute("data-theme",t)})();</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tolz 🎀 — Hair Accessories, Waist Beads, Perfumes & Jewelry</title>
@@ -1172,6 +1172,106 @@ a,button,label,select,summary,[onclick],input[type=checkbox],input[type=radio],i
 input[type=text],input[type=tel],input[type=email],input[type=password],input[type=number]{cursor:text!important}
 .trail{position:fixed;z-index:9999;pointer-events:none;color:#c9962f;font-size:12px;line-height:1;opacity:.9;transform:translate(-50%,-50%);animation:trail .8s ease-out forwards}
 @keyframes trail{to{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + 22px)) scale(.4)}}
+
+/* ===== THEMES: pink (default) | white | black — switched with data-theme on <html> ===== */
+:root{--bg1:#ffe6f1;--bg2:#fff6fa;--surface:#fff;--surface2:#fff5f9;--header-bg:rgba(255,214,232,.94);
+--hero-a:#ffb0d0;--hero-b:#ffcfe4;--hero-c:#ffe3ef;--hero-glow:rgba(255,255,255,.6);--testi-a:#ffd3e6;--testi-b:#ffeaf3;
+--foot-a:#ff5fa2;--foot-b:#e8307f;--bag-a:#fff7fb;--bag-b:#ffe0ee;--menu-a:#ffd9ec;--menu-b:#fff5f9;--name:#b03a62;--about-text:#7d2a52;--about-veil:transparent}
+html[data-theme="white"]{--pink-light:#fff;--pink-soft:#f6eef2;--pink-border:#eadde4;--pink-main:#d94f86;--pink-deep:#b9336a;--pink-dark:#8e1f50;--pink-text:#6b5560;--ink:#2a1b23;
+--shadow-soft:0 6px 18px rgba(60,20,40,.1);--shadow-hover:0 14px 28px rgba(185,51,106,.25);
+--bg1:#fff;--bg2:#faf5f8;--surface:#fff;--surface2:#fcf8fa;--header-bg:rgba(255,255,255,.95);
+--hero-a:#fff;--hero-b:#fcf0f5;--hero-c:#f7e4ec;--hero-glow:rgba(217,79,134,.12);--testi-a:#f8f1f4;--testi-b:#fff;
+--foot-a:#d94f86;--foot-b:#a82d62;--bag-a:#fff;--bag-b:#faeff4;--menu-a:#fff;--menu-b:#faf1f5;--name:#8e1f50;--about-text:#4a2f3b;--about-veil:rgba(255,255,255,.5)}
+html[data-theme="black"]{color-scheme:dark;--pink-light:#0f0a0d;--pink-soft:#1f1419;--pink-border:#3a2630;--pink-main:#ff5fa2;--pink-deep:#ec2f85;--pink-dark:#ffb3d1;--pink-text:#cdb2bf;--ink:#f4e9ee;
+--shadow-soft:0 6px 20px rgba(0,0,0,.5);--shadow-hover:0 14px 30px rgba(255,95,162,.3);
+--bg1:#0f0a0d;--bg2:#1a1016;--surface:#1c1319;--surface2:#24171f;--header-bg:rgba(16,10,14,.94);
+--hero-a:#2a1322;--hero-b:#1d0e17;--hero-c:#150a11;--hero-glow:rgba(255,95,162,.22);--testi-a:#1f1419;--testi-b:#140b10;
+--foot-a:#220f1a;--foot-b:#0c0509;--bag-a:#24171f;--bag-b:#170d13;--menu-a:#24171f;--menu-b:#120b0f;--name:#ffc4da;--about-text:#f0dce6;--about-veil:rgba(15,10,13,.82)}
+body{background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%);color:var(--ink)}
+header{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 100%/24px 10px repeat-x,var(--header-bg)}
+.hero{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 calc(100% - 16px)/24px 10px repeat-x,radial-gradient(circle at 15% 30%,var(--hero-glow),transparent 40%),linear-gradient(135deg,var(--hero-a) 0%,var(--hero-b) 50%,var(--hero-c) 100%)}
+.testimonials{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 18px/24px 10px repeat-x,linear-gradient(135deg,var(--testi-a),var(--testi-b))}
+footer{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 18px/24px 10px repeat-x,linear-gradient(135deg,var(--foot-a),var(--foot-b))}
+.mobile-menu{background:linear-gradient(180deg,var(--menu-a),var(--menu-b))}
+.product-card,.badge-card,.testimonial-card,.hcard{background:linear-gradient(var(--surface),var(--surface)) padding-box,linear-gradient(135deg,#f6dc94,#c9962f 50%,#f0cf7a) border-box}
+.variant-modal,.confirm-card,.om-box{background:linear-gradient(var(--surface2),var(--surface2)) padding-box,linear-gradient(135deg,#f6dc94,#c9962f 50%,#f0cf7a) border-box}
+.currency-switch,.hero-badge,.search-wrap input,.tab-btn,.variant-opt,.cart-item,.checkout-form input[type="text"],.checkout-form input[type="tel"],.om-box input,.om-box select,.own-tools button,#ownerBar,#ownerBar button,.om button,.hnav,.about-highlight{background:var(--surface)}
+.confirm-summary{background:var(--surface2)}
+.confirm-screen{background:radial-gradient(circle at 20% 25%,var(--hero-glow),transparent 45%),linear-gradient(135deg,var(--hero-a),var(--hero-c))}
+.bag-inner{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10' fill='none' stroke='%23c9962f' stroke-width='1'%3E%3Cpath d='M0 5L6 1 12 5 18 1 24 5M0 5L6 9 12 5 18 9 24 5'/%3E%3Ccircle cx='12' cy='5' r='1.1' fill='%23c9962f'/%3E%3C/svg%3E") 0 8px/24px 10px repeat-x,linear-gradient(170deg,var(--bag-a),var(--bag-b))}
+.product-name{color:var(--name)}
+.about p{color:var(--about-text)}
+.about::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--about-veil);pointer-events:none}
+input::placeholder{color:var(--pink-text);opacity:.7}
+html[data-theme="black"] .tag-new,html[data-theme="black"] .toast{background:var(--pink-main);color:#fff}
+html[data-theme="black"] .hero-art svg{filter:drop-shadow(0 18px 40px rgba(255,95,162,.35))}
+/* navbar theme toggle */
+.theme-switch{display:flex;align-items:center;gap:7px;padding:6px 9px;border:1px solid var(--gold);border-radius:30px;background:var(--surface)}
+.theme-switch button{width:20px;height:20px;padding:0;border-radius:50%;border:1.5px solid var(--gold);cursor:pointer;transition:transform .2s}
+.theme-switch button:hover{transform:scale(1.15)}
+.theme-switch button[data-t="white"]{background:#fff}
+.theme-switch button[data-t="black"]{background:#140910}
+.theme-switch button[data-t="pink"]{background:linear-gradient(135deg,#ffb0d0,#ff5fa2)}
+.theme-switch button.on{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--gold)}
+/* ===== FLUID SIZING: cards and boxes keep good proportions on every screen ===== */
+:root{--gap:clamp(12px,2.2vw,30px);--card-w:clamp(132px,42vw,262px)}
+.products-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--card-w)),var(--card-w)));justify-content:center;gap:var(--gap)}
+.product-card{display:flex;flex-direction:column;padding-bottom:clamp(14px,2vw,22px)}
+.product-img{height:auto;aspect-ratio:1/1}
+.product-name{font-size:clamp(14px,1.5vw+6px,17px);margin:clamp(10px,1.6vw,15px) clamp(8px,1.5vw,15px) 5px;min-height:2.5em;display:flex;align-items:center;justify-content:center;line-height:1.25}
+.product-price{font-size:clamp(16px,1.2vw+9px,19px);margin-bottom:clamp(10px,1.6vw,15px)}
+.product-card .btn{margin-top:auto;align-self:center;padding:clamp(9px,1.2vw,11px) clamp(18px,3vw,30px);font-size:clamp(12.5px,1.4vw,14px)}
+.testimonial-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,clamp(230px,28vw,320px)),1fr));gap:var(--gap)}
+.testimonial-card{padding:clamp(20px,3vw,30px) clamp(18px,2.6vw,26px)}
+.badges{gap:clamp(10px,2vw,20px);padding-inline:clamp(12px,3vw,20px)}
+.badge-card{flex:1 1 clamp(130px,20vw,200px);max-width:240px;padding:clamp(14px,2vw,18px) clamp(12px,2.4vw,28px)}
+.tab-btn{padding:clamp(7px,1.2vw,10px) clamp(14px,2.2vw,22px);font-size:clamp(12.5px,1.4vw,14px)}
+.hero p{font-size:clamp(15px,1.4vw+8px,18px)}
+.about-highlight{padding:clamp(12px,2vw,16px) clamp(16px,3vw,28px);font-size:clamp(14px,1.4vw+6px,17px)}
+section:not(.hero):not(.about){padding-block:clamp(52px,8vw,80px)}
+.hcard{flex:0 0 clamp(210px,70vw,272px)}
+.holo{height:auto;aspect-ratio:5/4}
+.variant-modal{width:min(92vw,420px);padding:clamp(20px,4vw,30px)}
+.confirm-card{width:min(92vw,520px);padding:clamp(22px,4vw,40px)}
+.om-box{padding:clamp(18px,3vw,26px)}
+@media (max-width:560px){
+ header{padding:10px 3%;gap:8px}
+ .header-right{gap:6px}
+ .logos img{height:32px;width:32px}
+ .logo{font-size:20px;letter-spacing:3px}
+ .brand{gap:6px}
+ .theme-switch{padding:4px;gap:0;border-radius:50%}
+ .theme-switch button:not(.on){display:none}
+ .theme-switch button.on{width:24px;height:24px;box-shadow:none}
+ .cc{display:none}
+ .currency-switch button{padding:6px 11px;font-size:13px}
+ .cart-icon{padding:7px 10px;font-size:12px;white-space:nowrap}
+ .hcard{flex-basis:78%}
+}
+@media (max-width:400px){.currency-switch button{padding:6px 8px;font-size:12px}.cart-icon{padding:7px 8px}.header-right{gap:4px}.brand::after{display:none}.logo{font-size:18px;letter-spacing:2px}.hamburger{transform:scale(.85);margin-right:-4px}}
+.products-section{max-width:1280px;padding-inline:clamp(14px,4vw,40px)}
+
+/* gold / silver choice */
+.variant-modal .btn{animation:none}
+.mdot{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.2)}
+.mdot.gold,.metal.gold .mdot{background:linear-gradient(135deg,#f9e7b0,#c9962f 55%,#e8c872)}
+.mdot.silver,.metal.silver .mdot{background:linear-gradient(135deg,#fff,#b9bec6 55%,#e6e9ee)}
+.variant-opt.metal{padding:12px 26px;font-weight:600;font-size:15px}
+.metal-note{display:flex;justify-content:center;align-items:center;gap:3px;font-size:12px;color:var(--pink-text);margin:-2px 0 6px}
+.metal-note .mdot{width:11px;height:11px;margin:0}
+.om-box .chk{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink);margin:14px 0 0}
+.om-box .chk input{width:auto}
+
+/* colour circles */
+.color-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 10px;margin-bottom:14px}
+.color-opt{display:flex;flex-direction:column;align-items:center;gap:5px;width:56px;padding:2px;background:none;border:0;font-family:inherit;font-size:11px;color:var(--pink-text)}
+.color-opt i{display:block;width:38px;height:38px;border-radius:50%;border:2px solid var(--pink-border);box-shadow:inset 0 -3px 6px rgba(0,0,0,.12);transition:transform .2s,box-shadow .2s}
+.color-opt:hover i{transform:scale(1.1)}
+.color-opt.selected i{border-color:var(--gold);box-shadow:0 0 0 3px var(--surface2),0 0 0 5px var(--gold)}
+.color-opt.selected span{color:var(--pink-dark);font-weight:600}
+.color-opt.other i{background:conic-gradient(#ff5f6d,#ffc371,#fff56d,#7cf0a6,#6dd5ff,#b88cff,#ff5fa2,#ff5f6d)}
+.color-other{width:100%;margin:0 0 16px;padding:11px 14px;border:2px solid var(--pink-border);border-radius:14px;background:var(--surface);color:var(--ink);font-family:inherit;font-size:14px}
+.color-other[hidden]{display:none}.color-other:focus{outline:none;border-color:var(--gold)}
 </style>
 </head>
 <body>
@@ -1195,10 +1295,11 @@ input[type=text],input[type=tel],input[type=email],input[type=password],input[ty
         </nav>
 
         <div class="header-right">
+            <div class="theme-switch" role="group" aria-label="Colour theme"><button type="button" data-t="white" onclick="themeClick('white')" aria-label="White theme" title="White"></button><button type="button" data-t="black" onclick="themeClick('black')" aria-label="Black theme" title="Black"></button><button type="button" data-t="pink" onclick="themeClick('pink')" aria-label="Pink theme" title="Pink"></button></div>
             <!-- Currency switcher -->
             <div class="currency-switch" id="currencySwitch">
-                <button id="btnNGN" onclick="setCurrency('NGN')">₦ NGN</button>
-                <button id="btnUSD" onclick="setCurrency('USD')">$ USD</button>
+                <button id="btnNGN" onclick="setCurrency('NGN')">₦<span class="cc"> NGN</span></button>
+                <button id="btnUSD" onclick="setCurrency('USD')">$<span class="cc"> USD</span></button>
             </div>
 
             <button class="cart-icon" onclick="toggleCart()">🛍️ (<span id="cart-count">0</span>)</button>
@@ -1356,7 +1457,7 @@ input[type=text],input[type=tel],input[type=email],input[type=password],input[ty
             <button class="variant-close" onclick="hideVariant()">✕</button>
             <h3 id="vName"></h3>
             <p class="variant-price" id="vPrice"></p>
-            <p style="font-size:13px;color:var(--pink-text);margin-bottom:10px;">Choose your size / variant 🎀</p>
+            <p id="vHint" style="font-size:13px;color:var(--pink-text);margin-bottom:10px;">Choose your size / variant 🎀</p>
             <div class="variant-options" id="vOptions"></div>
             <button class="btn" id="vAddBtn" onclick="confirmVariantAdd()" disabled
                     style="opacity:.5;">Add to Bag 🛍️</button>
@@ -1502,13 +1603,23 @@ function openProductForm(id) {
     const cats = [...new Set(CATEGORIES.map(c => c.id).filter(c => c !== "all"))];
     omShow(`<h3>${id ? "Edit product" : "Add product"}</h3>
         <label>Name</label><input id="pf_name" value="${(p.name || "").replace(/"/g, "&quot;")}">
-        <label>Category</label><input id="pf_cat" list="pf_cats" value="${p.category || ""}"><datalist id="pf_cats">${cats.map(c => `<option value="${c}">`).join("")}</datalist>
+        <label>Category</label><input id="pf_cat" list="pf_cats" oninput="autoMetal()" value="${p.category || ""}"><datalist id="pf_cats">${cats.map(c => `<option value="${c}">`).join("")}</datalist>
         <div class="row"><div><label>Price (₦)</label><input id="pf_price" type="number" min="0" value="${p.price ? Math.round(p.price * NGN_RATE) : ""}"></div>
         <div><label>Old price (₦, optional)</label><input id="pf_old" type="number" min="0" value="${p.oldPrice ? Math.round(p.oldPrice * NGN_RATE) : ""}"></div></div>
         <label>Label</label><select id="pf_tag">${["", "NEW", "BESTSELLER"].map(t => `<option value="${t}" ${p.tag === t ? "selected" : ""}>${t || "None"}</option>`).join("")}</select>
+        <label>Colour choices (optional, comma separated)</label><input id="pf_colors" placeholder="e.g. Clear, Pink, Blue" value="${(p.colors || []).map(c => c.name).join(", ")}">
+        <label class="chk"><input id="pf_metals" type="checkbox" ${hasMetals(p) ? "checked" : ""}> Offer gold / silver choice</label>
         <label>Photo ${id ? "(leave empty to keep current)" : ""}</label><input id="pf_img" type="file" accept="image/*" onchange="previewPf(this)">
         <img class="prev" id="pf_prev" alt="" ${p.img ? `src="${p.img}" style="display:block"` : ""}>
         <div class="acts"><button onclick="closeOwner()">Cancel</button><button class="go" onclick="saveProduct('${id || ""}')">Save</button></div>`);
+}
+function autoMetal() { if (/^(jewelry|jewellery|earrings)$/i.test($id("pf_cat").value.trim())) $id("pf_metals").checked = true; }
+const COLOR_HEX = { clear: "#f4efe9", transparent: "#f4efe9", nude: "#e8c4a0", skin: "#e8c4a0", cream: "#f5ecd9", "rose gold": "#d9a79c", "baby blue": "#9fd3f5", "baby pink": "#ffc9dc", "light pink": "#ffc9dc", "light blue": "#b9e0fa", "light green": "#b8ecc6", "sky blue": "#8fd0f5", "hot pink": "#ff4f9a", mint: "#b8ecd0", "mint green": "#b8ecd0", peach: "#ffcba4", lilac: "#d6b8f2", "baby yellow": "#fff1a8" };
+function parseColors(txt, old) {
+    return txt.split(",").map(x => x.replace(/[<>"'`&\\]/g, "").trim().slice(0, 20)).filter(Boolean).slice(0, 12).map(n => {
+        const k = n.toLowerCase(), ex = (old || []).find(c => c.name.toLowerCase() === k);
+        return ex || { name: n, hex: COLOR_HEX[k] || (CSS.supports("color", k.replace(/\s+/g, "")) ? k.replace(/\s+/g, "") : "#d9c9cf") };
+    });
 }
 function previewPf(inp) { const f = inp.files[0]; if (!f) return; const i = $id("pf_prev"); i.src = URL.createObjectURL(f); i.style.display = "block"; }
 function shrink(file) {
@@ -1533,7 +1644,9 @@ async function saveProduct(id) {
     if (file) { try { p.img = await shrink(file); } catch (e) { return showToast("That photo couldn't be read"); } }
     if (!p.img) return showToast("Add a photo");
     const prev = p.price;
-    Object.assign(p, { name, category: cat, price: price / NGN_RATE, oldPrice: old > price ? old / NGN_RATE : 0, tag: $id("pf_tag").value });
+    Object.assign(p, { name, category: cat, price: price / NGN_RATE, oldPrice: old > price ? old / NGN_RATE : 0, tag: $id("pf_tag").value, metals: $id("pf_metals").checked });
+    const cols = parseColors($id("pf_colors").value, p.colors);
+    if (cols.length) p.colors = cols; else delete p.colors;
     if (p.sizes && prev != null) p.sizes.forEach(z => z.price = Math.max(0, z.price + p.price - prev));
     if (isNew) PRODUCTS.unshift(p);
     if (await persist()) { closeOwner(); setProducts([...PRODUCTS]); showToast(isNew ? "Product added" : "Product updated"); }
@@ -1647,7 +1760,11 @@ async function removeProduct(id) {
         // ----- JEWELRY -----
         { name: "Dainty Layered Necklace",      price: 1.60,  category: "jewelry",     img: "img/bb50cbf4-be6c-4a19-ada5-df4ab51a8abb.jpeg", tag: "",           oldPrice: 0, stars: 5 },
         { name: "Charm Bracelet",              price: 2.50,  category: "jewelry",     img: "img/charm bracelet.jpeg", tag: "NEW",        oldPrice: 0, stars: 5 },
-        { name: "Vanclife Bracelets",                price: 2.50,  category: "jewelry",     img: "img/vancliffe.jpg", tag: "",           oldPrice: 0, stars: 4 }
+        { name: "Vanclife Bracelets",                price: 2.50,  category: "jewelry",     img: "img/vancliffe.jpg", tag: "",           oldPrice: 0, stars: 4 },
+
+        // ----- SKINCARE -----
+        { name: "Pimple Patch", price: 0.75, category: "skincare", img: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA0MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2cnIHgxPScwJyB5MT0nMCcgeDI9JzEnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9J3JnYigyNTUsMjExLDIzMCknLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9J3JnYigyNTUsMTI3LDE3NiknLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzQwMCcgZmlsbD0ndXJsKCNnKScvPjxyZWN0IHg9JzMwJyB5PSczMCcgd2lkdGg9JzM0MCcgaGVpZ2h0PSczNDAnIHJ4PSc0MCcgZmlsbD0nd2hpdGUnIGZpbGwtb3BhY2l0eT0nLjM1JyBzdHJva2U9J3JnYigyMDEsMTUwLDQ3KScgc3Ryb2tlLXdpZHRoPSczJy8+PGNpcmNsZSBjeD0nOTUnIGN5PSc5NScgcj0nMzgnIGZpbGw9J3doaXRlJyBmaWxsLW9wYWNpdHk9Jy45JyBzdHJva2U9J3JnYigyMDEsMTUwLDQ3KScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nOTUnIGN5PSc5NScgcj0nMjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDI1NSwxNDMsMTkwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScyIDUnLz48cGF0aCBkPSdNODEgNzdROTEgNjkgMTAzIDc1JyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9Jzk1JyBjeT0nMjAwJyByPSczOCcgZmlsbD0nd2hpdGUnIGZpbGwtb3BhY2l0eT0nLjknIHN0cm9rZT0ncmdiKDIwMSwxNTAsNDcpJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc5NScgY3k9JzIwMCcgcj0nMjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDI1NSwxNDMsMTkwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScyIDUnLz48cGF0aCBkPSdNODEgMTgyUTkxIDE3NCAxMDMgMTgwJyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9Jzk1JyBjeT0nMzA1JyByPSczOCcgZmlsbD0nd2hpdGUnIGZpbGwtb3BhY2l0eT0nLjknIHN0cm9rZT0ncmdiKDIwMSwxNTAsNDcpJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc5NScgY3k9JzMwNScgcj0nMjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDI1NSwxNDMsMTkwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScyIDUnLz48cGF0aCBkPSdNODEgMjg3UTkxIDI3OSAxMDMgMjg1JyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9JzIwMCcgY3k9Jzk1JyByPSczOCcgZmlsbD0nd2hpdGUnIGZpbGwtb3BhY2l0eT0nLjknIHN0cm9rZT0ncmdiKDIwMSwxNTAsNDcpJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScyMDAnIGN5PSc5NScgcj0nMjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDI1NSwxNDMsMTkwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScyIDUnLz48cGF0aCBkPSdNMTg2IDc3UTE5NiA2OSAyMDggNzUnIHN0cm9rZT0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PGNpcmNsZSBjeD0nMjAwJyBjeT0nMjAwJyByPSczOCcgZmlsbD0nd2hpdGUnIGZpbGwtb3BhY2l0eT0nLjknIHN0cm9rZT0ncmdiKDIwMSwxNTAsNDcpJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PScyMDAnIGN5PScyMDAnIHI9JzIyJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyNTUsMTQzLDE5MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMiA1Jy8+PHBhdGggZD0nTTE4NiAxODJRMTk2IDE3NCAyMDggMTgwJyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzMwNScgcj0nMzgnIGZpbGw9J3doaXRlJyBmaWxsLW9wYWNpdHk9Jy45JyBzdHJva2U9J3JnYigyMDEsMTUwLDQ3KScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMjAwJyBjeT0nMzA1JyByPScyMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjU1LDE0MywxOTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzIgNScvPjxwYXRoIGQ9J00xODYgMjg3UTE5NiAyNzkgMjA4IDI4NScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48Y2lyY2xlIGN4PSczMDUnIGN5PSc5NScgcj0nMzgnIGZpbGw9J3doaXRlJyBmaWxsLW9wYWNpdHk9Jy45JyBzdHJva2U9J3JnYigyMDEsMTUwLDQ3KScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzA1JyBjeT0nOTUnIHI9JzIyJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyNTUsMTQzLDE5MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMiA1Jy8+PHBhdGggZD0nTTI5MSA3N1EzMDEgNjkgMzEzIDc1JyBzdHJva2U9J3doaXRlJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9JzMwNScgY3k9JzIwMCcgcj0nMzgnIGZpbGw9J3doaXRlJyBmaWxsLW9wYWNpdHk9Jy45JyBzdHJva2U9J3JnYigyMDEsMTUwLDQ3KScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nMzA1JyBjeT0nMjAwJyByPScyMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjU1LDE0MywxOTApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzIgNScvPjxwYXRoIGQ9J00yOTEgMTgyUTMwMSAxNzQgMzEzIDE4MCcgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48Y2lyY2xlIGN4PSczMDUnIGN5PSczMDUnIHI9JzM4JyBmaWxsPSd3aGl0ZScgZmlsbC1vcGFjaXR5PScuOScgc3Ryb2tlPSdyZ2IoMjAxLDE1MCw0NyknIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzMwNScgY3k9JzMwNScgcj0nMjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDI1NSwxNDMsMTkwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScyIDUnLz48cGF0aCBkPSdNMjkxIDI4N1EzMDEgMjc5IDMxMyAyODUnIHN0cm9rZT0nd2hpdGUnIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTM1MiA1Mmw2IDE0IDE0IDYtMTQgNi02IDE0LTYtMTQtMTQtNiAxNC02eicgZmlsbD0ncmdiKDIwMSwxNTAsNDcpJy8+PC9zdmc+", tag: "NEW", oldPrice: 0, stars: 5,
+          colors: [ {name:"Clear",hex:"#f4efe9"}, {name:"Pink",hex:"#ffb3d1"}, {name:"Yellow",hex:"#ffe27a"}, {name:"Blue",hex:"#8fd0f5"}, {name:"Green",hex:"#9fe2b4"}, {name:"Purple",hex:"#c4a4f0"}, {name:"Black",hex:"#2b2326"} ] }
     ];
 
     const CATEGORIES = [
@@ -1659,7 +1776,8 @@ async function removeProduct(id) {
         { id: "waist beads", label: "🌈 Waist Beads" },
         { id: "perfumes",    label: "🌸 Perfumes" },
         { id: "earrings",    label: "💧 Earrings" },
-        { id: "jewelry",     label: "💍 Jewelry" }
+        { id: "jewelry",     label: "💍 Jewelry" },
+        { id: "skincare",    label: "🩹 Skincare" }
     ];
 
     // ==================================================
@@ -1683,34 +1801,75 @@ async function removeProduct(id) {
     // ==================================================
     // VARIANT PICKER (SCRUNCHIES ONLY)
     // ==================================================
+    // Jewelry and earrings are offered in gold or silver (owner can switch it per product)
+    function hasMetals(p) {
+        return p.metals !== undefined ? !!p.metals : ["jewelry", "earrings"].includes(p.category);
+    }
     let currentVariantProduct = null;
     let selectedVariant = null;
 
     function openVariant(product) {
         // Direct checkout skip for everything except Scrunchies
-        if (product.category !== "scrunchies" || !product.sizes || product.sizes.length === 0) {
+        const hasSizes = product.category === "scrunchies" && product.sizes && product.sizes.length > 0;
+        const hasColors = !hasSizes && Array.isArray(product.colors) && product.colors.length > 0;
+        const metals = !hasSizes && !hasColors && hasMetals(product);
+        if (!hasSizes && !metals && !hasColors) {
             addToCart(product.name, product.price);
             return;
         }
+        const opts = hasSizes ? product.sizes : [{ name: "Gold", price: product.price }, { name: "Silver", price: product.price }];
 
         currentVariantProduct = product;
         selectedVariant = null;
 
         document.getElementById("vName").textContent = product.name;
+        document.getElementById("vHint").textContent = hasColors ? "Choose your colour 🎨" : metals ? "Choose your metal ✨" : "Choose your size / variant 🎀";
         document.getElementById("vPrice").textContent = formatMoney(product.price);
         
-        document.getElementById("vOptions").innerHTML = product.sizes.map(opt =>
-            `<button class="variant-opt" onclick='pickVariant(this, "${opt.name}", ${opt.price})'>
-                ${opt.name} (${formatMoney(opt.price)})
+        document.getElementById("vOptions").innerHTML = opts.map(opt =>
+            `<button class="variant-opt${metals ? " metal " + opt.name.toLowerCase() : ""}" onclick='pickVariant(this, "${opt.name}", ${opt.price})'>
+                ${metals ? '<i class="mdot"></i>' : ""}${opt.name}${metals ? "" : " (" + formatMoney(opt.price) + ")"}
             </button>`
         ).join("");
 
+        if (hasColors) renderColorOptions(product);
         const addBtn = document.getElementById("vAddBtn");
         addBtn.disabled = true;
         addBtn.style.opacity = ".5";
-        addBtn.textContent = "Pick a size first 👀";
+        addBtn.textContent = hasColors ? "Pick a colour first 🎨" : metals ? "Pick gold or silver first ✨" : "Pick a size first 👀";
 
         document.getElementById("variantOverlay").classList.add("show");
+    }
+
+    // Colour circles: tap to select, tap again to unselect; "Other" lets the customer type a colour
+    function cleanColor(v) { return v.replace(/[<>"'`&\\]/g, "").replace(/\s+/g, " ").trim().slice(0, 24); }
+    function renderColorOptions(p) {
+        selectedVariant = null;
+        document.getElementById("vOptions").innerHTML =
+            '<div class="color-row">' + p.colors.map((c, i) =>
+                `<button type="button" class="color-opt" data-i="${i}" onclick="toggleColor(${i})" aria-pressed="false" aria-label="${c.name}" title="${c.name}"><i style="background:${c.hex}"></i><span>${c.name}</span></button>`).join("") +
+            '<button type="button" class="color-opt other" data-i="other" onclick="toggleColor(\'other\')" aria-pressed="false" aria-label="Other colour"><i></i><span>Other</span></button></div>' +
+            '<input id="vOther" class="color-other" type="text" maxlength="24" placeholder="Type the colour you want" oninput="colorTyped()" hidden>';
+    }
+    function toggleColor(i) {
+        const btn = document.querySelector('.color-opt[data-i="' + i + '"]'), was = btn.classList.contains("selected");
+        document.querySelectorAll(".color-opt").forEach(b => { b.classList.remove("selected"); b.setAttribute("aria-pressed", "false"); });
+        const other = document.getElementById("vOther");
+        other.hidden = true;
+        let label = null;
+        if (!was) {
+            btn.classList.add("selected"); btn.setAttribute("aria-pressed", "true");
+            if (i === "other") { other.hidden = false; other.focus(); const v = cleanColor(other.value); label = v ? "Other: " + v : null; }
+            else label = currentVariantProduct.colors[i].name;
+        }
+        setColorLabel(label);
+    }
+    function colorTyped() { const v = cleanColor(document.getElementById("vOther").value); setColorLabel(v ? "Other: " + v : null); }
+    function setColorLabel(label) {
+        selectedVariant = label ? { name: label, price: currentVariantProduct.price } : null;
+        const b = document.getElementById("vAddBtn");
+        b.disabled = !label; b.style.opacity = label ? "1" : ".5";
+        b.textContent = label ? `Add ${label} to Bag 🛍️` : "Pick a colour first 🎨";
     }
 
     function pickVariant(btn, sizeName, sizePrice) {
@@ -1830,6 +1989,8 @@ async function removeProduct(id) {
                 </div>
                 <div class="product-name">${p.name}</div>
                 <div class="stars">${"★".repeat(p.stars)}${"☆".repeat(5 - p.stars)}</div>
+                ${p.colors && p.colors.length ? '<div class="metal-note">' + p.colors.slice(0, 5).map(c => `<i class="mdot" style="background:${c.hex}"></i>`).join("") + ' Pick your colour</div>' : ""}
+                ${hasMetals(p) ? '<div class="metal-note"><i class="mdot gold"></i><i class="mdot silver"></i>Gold &amp; Silver</div>' : ""}
                 <div class="product-price">
                     ${p.oldPrice ? `<span class="old-price">${formatMoney(p.oldPrice)}</span>` : ""}
                     ${formatMoney(p.price)}
@@ -2073,6 +2234,22 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { $id("bagSt
         document.body.appendChild(t);setTimeout(()=>t.remove(),800);
     },{passive:true});
 })();
+</script>
+<script>
+function themeClick(t){
+    const cur = document.documentElement.getAttribute("data-theme");
+    if (t === cur && matchMedia("(max-width:560px)").matches) { const o = ["pink", "white", "black"]; t = o[(o.indexOf(cur) + 1) % 3]; }
+    setTheme(t);
+}
+function setTheme(t){
+    document.documentElement.setAttribute("data-theme", t);
+    try { localStorage.setItem("tolz_theme", t); } catch (e) {}
+    document.querySelectorAll(".theme-switch button").forEach(b => { const on = b.dataset.t === t; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    let m = document.querySelector('meta[name="theme-color"]');
+    if (!m) { m = document.createElement("meta"); m.name = "theme-color"; document.head.appendChild(m); }
+    m.content = { white: "#ffffff", black: "#100a0e", pink: "#ffd6e8" }[t];
+}
+setTheme(document.documentElement.getAttribute("data-theme") || "pink");
 </script>
 </body>
 </html>
